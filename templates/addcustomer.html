@@ -1,0 +1,23 @@
+{% extends "layout.html" %} {% block title %}Add Customer{% endblock %} {% block
+content %}
+<form action="/add_customer" method="post">
+  <h1>Add a Customer</h1>
+  <div class="name_block">
+    <div class="first_nameDiv">
+      <label for="firstname_input">First Name: </label>
+      <input id="firstname_input" name="first_name" type="text" />
+    </div>
+    <div class="last_nameDiv" id="last_nameDiv">
+      <label for="lastname_input">Last Name: </label>
+      <input id="lastname_input" name="last_name" type="text" />
+    </div>
+  </div>
+
+  <div id="phoneblock">
+    <label for="phoneno_input">Phone Number: </label>
+    <input type="text" id="phoneno_input" name="phone_no" />
+  </div>
+
+  <button type="Submit" id="save_customerBtn">Save Customer</button>
+</form>
+{% endblock content %}

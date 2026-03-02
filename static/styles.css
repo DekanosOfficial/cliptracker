@@ -1,0 +1,42 @@
+.card-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.card {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  flex: 1 1 150px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+.card h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.customer-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.customer-card {
+  background: #222;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+.customer-card:hover {
+  transform: scale(1.03);
+}
+.customer-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #00f;
+  text-decoration: underline;
+}

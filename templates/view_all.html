@@ -1,0 +1,12 @@
+{% extends "layout.html" %} {% block content %}
+<div class="card-grid">
+  {% for customer in customers %}
+  <div class="card">
+    <h3>{{ customer.first_name }} {{ customer.last_name }}</h3>
+    <p>Phone: {{ customer.phone_no or '-'}}</p>
+    <p>Visits: {{ customer.visit_count }}</p>
+    <p>Last: {{ customer.last_visit_date or '-' }}</p>
+  </div>
+  {% endfor %}
+</div>
+{% endblock content %}
